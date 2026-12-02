@@ -1,4 +1,5 @@
 > 2026-11-26 개편: 사이트는 형사 특화 단일 페이지(index.html)로 바뀌었고 칼럼은 _archive/로 옮겨 비공개. hub.py·site.py를 실행하면 첫 화면이 예전 구조로 덮어써지니 실행하지 말 것. 자세한 내용은 _archive/README.md
+> 죄명별 가이드: 원고는 _tools/guides.py, 수정 후 `python3 _tools/build_guides.py` 실행 → guide.html, guide/*.html, 공통 메뉴, sitemap.xml 갱신. 게시일은 표시하지 않음.
 
 # 사이트 빌드 도구 (Jekyll이 _ 폴더는 배포하지 않음)
 
